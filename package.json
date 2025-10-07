@@ -1,0 +1,16 @@
+{
+  "name": "test-deploy",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "start": "parcel src/index.html",
+    "build": "parcel build src/index.html  --dist-dir docs --public-url ./"
+  },
+  "keywords": [],
+  "author": "Vova <vovatro8118@gmail.com>",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "parcel": "^2.16.0"
+  }
+}
